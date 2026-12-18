@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use CarbonScroll-HT, cite this repository and the original planar-structure dataset and RACE paper."
+title: CarbonScroll-HT
+type: dataset
+authors:
+  - name: CarbonScroll-HT contributors
+repository-code: https://github.com/tromer-unb/CarbonScroll-HT
+url: https://github.com/tromer-unb/CarbonScroll-HT
+abstract: "Frozen structures, electronic and energetic features, code and interpretable machine-learning analyses of carbon nanoscrolls generated from 1,234 planar sp2 carbon allotropes."
+keywords:
+  - carbon nanoscrolls
+  - high-throughput screening
+  - machine learning
+  - extended Huckel theory
+  - RACE
+  - MACE
+references:
+  - type: article
+    title: "High-Throughput Screening of Two-Dimensional Planar sp2 Carbon Space Associated with a Labeled Quotient Graph"
+    authors:
+      - family-names: Shi
+        given-names: Xizhi
+      - family-names: Li
+        given-names: Shifang
+      - family-names: Li
+        given-names: Jin
+      - family-names: Ouyang
+        given-names: Tao
+      - family-names: Zhang
+        given-names: Chunxiao
+      - family-names: Tang
+        given-names: Chao
+      - family-names: He
+        given-names: Chaoyu
+      - family-names: Zhong
+        given-names: Jianxin
+    year: 2021
+    journal: The Journal of Physical Chemistry Letters
+    doi: 10.1021/acs.jpclett.1c03193
+  - type: dataset
+    title: "Supporting information: original planar carbon allotrope CIFs"
+    doi: 10.1021/acs.jpclett.1c03193.s001
+    license: CC-BY-NC-4.0

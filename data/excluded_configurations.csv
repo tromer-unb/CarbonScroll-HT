@@ -1,0 +1,3 @@
+id,CIF,axis,natoms,mace_status,mace_fmax_eV_A,race_status,huckell_status,reason
+582,189-11-50-r5789-1.cif,a,531,MAX_STEPS,1.7085863038377,PENDING,PENDING,Final force above 0.05 eV/A
+1642,55-11-44-r5678-1.cif,a,396,MAX_STEPS,0.733105661412005,PENDING,PENDING,Final force above 0.05 eV/A

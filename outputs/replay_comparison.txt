@@ -1,0 +1,2 @@
+RACE 581 features max absolute difference: 0.0
+EHT graphene 256 mesh max eigenvalue difference (eV): 5.826450433232822e-13

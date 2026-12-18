@@ -1,0 +1,23 @@
+{
+  "id": 694,
+  "natoms": 110,
+  "AF_total_energy_eV": -17849.554524,
+  "FM_total_energy_eV": -17849.552914,
+  "FM_minus_AF_meV_cell": 1.609999999345746,
+  "FM_minus_AF_meV_atom": 0.014636363630415872,
+  "AF_fundamental_gap_eV": 0.13399999999999945,
+  "AF_crossing_bands_by_spin": [
+    0,
+    0
+  ],
+  "FM_crossing_bands_by_spin": [
+    1,
+    1
+  ],
+  "EHT_crossing_bands": [
+    3
+  ],
+  "EHT_signed_indirect_separation_eV": -0.6951769764864117,
+  "scf_k": 24,
+  "band_path_k_nonnegative": 129
+}

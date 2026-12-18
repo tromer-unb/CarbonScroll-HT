@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local CarbonScroll-HT extraction and calculation output
+/data/CIFs_all_original/
+/data/CIFs_parent/
+/data/CIFs_relaxed/
+/scrolls/
+/data/electronic_dense/systems/*/result.json
+/runs/
+/models/macempa0mediummodel

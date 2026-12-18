@@ -1,0 +1,3 @@
+# Carbon nanoscroll structures
+
+Initial archive: 2,468 scrolls; two per planar parent (nominal 6 Å radius, two turns; axial a and b). Relaxed archives: 2,466 converged individually valid structures. 2,464 are paired; 2 individually valid structures whose partners failed are archived but omitted from the final paired manifest. The exact extended XYZ files retain PBC (False, False, True). CIFs are intended for visualization and interoperability. Per-structure archives contain MACE, RACE and EHT metadata. All paths and hashes are indexed in ../../data/structures_index.csv. Use ../../scripts/unpack_data.py from the repository root. The parent source data are attributed under CC BY-NC 4.0; see ../../DATA_LICENSE.md.

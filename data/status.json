@@ -1,0 +1,39 @@
+{
+  "total": 2464,
+  "counts": {
+    "OK": 2464
+  },
+  "complete_pairs": 1232,
+  "settings": {
+    "nk_full": 256,
+    "mesh": "Gamma-centered; 129 nonnegative k, weights 1/2/.. /2/1",
+    "cutoff_A": 11.0,
+    "K": 1.75,
+    "weighted": true,
+    "spin_degenerate": true,
+    "orbitals": "C 2s,2px,2py,2pz",
+    "quadrature": [
+      24,
+      20,
+      12
+    ],
+    "sigma_eV": [
+      0.05,
+      0.15
+    ],
+    "energy_window_eV": [
+      -5.0,
+      5.0
+    ],
+    "dos_step_eV": 0.01,
+    "pbc": [
+      false,
+      false,
+      true
+    ],
+    "source_sha256": "c8bc0469ed837f7f2027c5034178a04f94c061e5b5eac92342f72cc6b4c19e1f",
+    "huckell_sha256": "0486d258e5e06e709c8916518a5c1747ddcac16a31f2f0e98436be867e126959",
+    "neighbors_sha256": "50fd7fa4293dff1431e4bf0f5787a095a28230f5e0115fa0aa19ee7ab1d05719",
+    "manifest_sha256": "2a25da6e38e2990beae99b56116a6dbfe89874061205d6270670b9a1e5514bed"
+  }
+}

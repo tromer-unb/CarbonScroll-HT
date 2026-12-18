@@ -1,0 +1,13 @@
+3.12.3 (main, Nov 25 2026, 18:13:16) [GCC 13.3.0]
+numpy==2.3.2
+pandas==2.3.1
+scipy==1.16.0
+scikit-learn==1.7.1
+xgboost==3.0.2
+matplotlib==3.10.3
+ase==3.25.0
+joblib==1.5.1
+Pillow==10.2.0
+shap==0.54.1
+requests==2.32.4
+numba==0.61.2

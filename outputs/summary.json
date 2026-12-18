@@ -1,0 +1,36 @@
+{
+  "n_scrolls": 2464,
+  "n_pairs": 1232,
+  "natoms_min": 110,
+  "natoms_max": 1215,
+  "energy_min": -9.25998772811312,
+  "energy_max": -8.151262204294751,
+  "energy_delta_median_abs_meV": 3.391190673469602,
+  "energy_delta_gt_50_meV": 99,
+  "direction_counts_5meV": [
+    298,
+    666,
+    268
+  ],
+  "zero_gap": 2129,
+  "positive_gap": 335,
+  "gap_max": 0.6453300145207681,
+  "gap_gt_50meV": 81,
+  "pair_gap_classes": [
+    1179,
+    13,
+    12,
+    28
+  ],
+  "d3_energy_spearman": 0.7647462717441815,
+  "size_delta_spearman": -0.3008645156259676,
+  "flagged_refine_ids": [
+    538
+  ],
+  "gap_refine_delta_max_eV": 0.0034288420489492,
+  "signed_refine_delta_max_eV": 0.0097192978911611,
+  "fermi_refine_delta_max_eV": 0.0163675257480733,
+  "graphene_EHT_signed_gap_eV": -0.6951769764864117,
+  "AF_gap_eV": 0.13399999999999945,
+  "AF_Ef_eV": -4.264151891429677
+}

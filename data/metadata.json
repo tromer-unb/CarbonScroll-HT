@@ -1,0 +1,17 @@
+{
+  "configurations_valid": 2466,
+  "configurations_excluded": 2,
+  "materials_paired": 1232,
+  "paired_configurations": 2464,
+  "parent_CIFs": 1232,
+  "relaxed_CIFs": 2466,
+  "initial_CHECK_retained": 6,
+  "max_cif_cartesian_roundtrip_A": 2.951974252855859e-13,
+  "filter": "MACE CONVERGED (Fmax <= 0.05 eV/A), RACE OK, HUCKEL OK",
+  "source_manifest_sha256": "8ee167c54dbad3a61a4005ad6d4488daf14aab59d4bdc89a69745a57812cf5e4",
+  "pbc": [
+    false,
+    false,
+    true
+  ]
+}

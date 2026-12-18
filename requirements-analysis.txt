@@ -1,0 +1,11 @@
+numpy==2.3.2
+pandas==2.3.1
+scipy
+scikit-learn==1.7.1
+xgboost==3.0.2
+matplotlib==3.10.3
+ase==3.25.0
+joblib
+Pillow
+shap==0.54.1
+requests

@@ -1,0 +1,4 @@
+-r requirements-analysis.txt
+mace-torch
+torch
+dftd3==1.7.0

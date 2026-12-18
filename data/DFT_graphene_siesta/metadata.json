@@ -1,0 +1,48 @@
+{
+  "id": 694,
+  "CIF": "191-1-2-r6VSgraphene.cif",
+  "axis": "a",
+  "natoms": 110,
+  "geometry_sha256": "ce3afb0f35483b9b58feb18723a457f2b1238e8fa4975fd11ec776f854687a8d",
+  "pseudopotential_source": "Archived carbon pseudopotential used in the production SIESTA calculation; see SHA256.",
+  "pseudopotential_sha256": "ad5e3a6652a9c10e416a1abcd25d63ce8527d2fb758f6dbc729e00bd18f4ec22",
+  "edge_indices": [
+    1,
+    110
+  ],
+  "cell_A": [
+    [
+      38.67195937809675,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      37.05618833880339,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      2.469
+    ]
+  ],
+  "xc": "GGA PBE",
+  "basis": "DZP",
+  "energy_shift_Ry": 0.01,
+  "mesh_cutoff_Ry": 300,
+  "scf_k": [
+    24,
+    48
+  ],
+  "bands_k_full": 256,
+  "spin_seeds": [
+    "AF",
+    "FM"
+  ],
+  "geometry_fixed": true,
+  "completed_scf_k": [
+    24
+  ],
+  "scf_k48_completed": false
+}

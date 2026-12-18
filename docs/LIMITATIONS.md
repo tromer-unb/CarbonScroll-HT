@@ -1,0 +1,9 @@
+# Scientific scope and limitations
+
+- The sample consists of computational planar allotropes and two constructed scroll directions at a single initial nominal radius. It does not establish experimental accessibility, dynamical/thermal stability, or a global optimum over radii and chiral angles.
+- MACE-D3 energies per atom quantify comparative model energetics for the relaxed scrolls. No matched-ribbon formation-energy reference, elastic constants, phonon spectra or experimental mechanical properties are provided.
+- The dense EHT calculation is spin-degenerate and uses a standard carbon parameter table. The alternative CNT fit source is not the production parameterization. EHT cannot resolve AF/FM energetic competition or interaction-driven gaps.
+- Only one graphene-derived scroll is benchmarked against SIESTA; AF and FM are nearly degenerate at the completed mesh. AF has a finite sampled 0.134 eV gap, so it must not be described as exactly gapless. FM and EHT show qualitative gapless behavior. No 48-k SCF confirmation is asserted. The benchmark does not validate all 2,464 electronic gaps.
+- The 0.05 eV gap classification is a screening convention. It is not a definitive metal/semiconductor classification; near-threshold values and mesh flags warrant further calculations.
+- Models use features of the already-relaxed geometry; their cross-validated performance describes a post-relaxation surrogate, not guaranteed prediction before optimization. Grouped folds prevent paired-parent leakage but cannot eliminate all topology similarities between different parents.
+- The public Git repository omits the bulky original full eigenvalue matrices except for the six figure/example systems. All DOS grids, scalar quantities, coordinates and provenance are retained; local replay is documented. Numerical recomputation is not required to regenerate the figures.
